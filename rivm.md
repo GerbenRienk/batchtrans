@@ -1,42 +1,24 @@
 ## Inleiding en algemene beschrijving
-De oplossing die we u willen aanbieden bestaat uit twee OpenSource pakketten: LibreClinica[^1] voor klinische data en LimeSurvey[^2] voor PatientReportedOutcomeMeasurements (PROM's).
+De oplossing die TrialDataSolutions u wil aanbieden bestaat uit twee OpenSource pakketten: LibreClinica[^1] voor klinische data en LimeSurvey[^2] voor PatientReportedOutcomeMeasurements (PROM's).
 Beide worden al decennia lang wereldwijd gebruikt en zijn uitstekend te combineren, omdat beide webservices ondersteunen. Samenwerking met TrialDataSolutions biedt het RIVM de mogelijkheid om deze techniek snel in te zetten, door training intern deskundigheid op te bouwen en bij tijdelijk capaciteits tekort een deel van de werkzaamheden uit te besteden.
 
-Vanzelfsprekend zijn we niet tot in detail op de hoogte van de IT infrastruktuur van het RIVM, maar we zagen in een publikatie over de database voor COVID-19 epidemiologie [^3] een architectuur plaat met het RIVM als het middelpunt, met een breed palet aan software. Dit betekent dat er (waarschijnlijk meer dan voldoende) expertise is om een extra Ubuntu-server in te richten om deze twee applicaties en zowel hun onderlinge communicatie, als de communicatie met interne en eventueel externe systemen te laten draaien.
+Vanzelfsprekend zijn we niet tot in detail op de hoogte van de IT infrastruktuur van het RIVM, maar we zagen in een publikatie over de database voor COVID-19 epidemiologie [^3] een architectuur plaat met het RIVM als het middelpunt, met een breed palet aan software. Dit betekent dat er (waarschijnlijk meer dan voldoende) expertise is om een extra Ubuntu-server in te richten om deze twee applicaties plus zowel hun onderlinge communicatie, als de communicatie met interne en eventueel externe systemen te laten draaien.
 
 We zagen dat het RIVM in het recente verleden gebruik heeft gemaakt van onder andere GLEAN[^4] en Castor[^5] en dit zijn natuurlijk produkten die zich bewezen hebben. Echter, voor wat bijvoorbeeld meertalige vragenlijsten, layout die anders is dan alles-in-een-lange-rij, gebruik van klikbare afbeeldingen, etc. is er weinig flexibiliteit om maatwerk te leveren.
 
-In Europa is de belangstellingen voor beide pakketten de laatste tijd erg gegroeid, mede in verband met Digitale Autonomie. Hier wordt het gebruikt door diverse universiteiten, het Deutsche Krebsforschungszentrum (DKFZ)[^6] en de WHO[^7]. En bijvoorbeeld in Japan heeft het University hospital Medical Information Network (UMIN) Center[8^] de Japanse vertaling[9^] compleet gemaakt en zij gaan dit begin volgend jaar presenteren aan de academische ziekenhuizen
+De belangstelling voor LibreClinica en LimeSurvey is de laatste tijd sterk gegroeid, mede in verband met de aandacht voor Digitale Autonomie. In Europa wordt het onder andere gebruikt door diverse universiteiten, het Deutsche Krebsforschungszentrum (DKFZ)[^6] en de WHO[^7], etc. En bijvoorbeeld in Japan heeft het University hospital Medical Information Network (UMIN) Center[8^] de Japanse vertaling[9^] compleet gemaakt en zij gaan dit begin volgend jaar presenteren aan de academische ziekenhuizen.
 
 Hieronder vindt u onze reactie op de gedetailleerde vragen, zoals gesteld op de powerpoint 
-## is dit voldoende aan bod gekomen?
-• Kostenmodel van de applicatie.
-• Balans tussen standaardoplossing en maatwerk.
-• Voldoen aan wet- en regelgeving voor mensgebonden onderzoek.
-• Beheer van de applicatie.
-• Leveranciersprofiel en continuïteit.
-
-Dia 2
-Thema’s voor marktverkenning
-A › De toekomstige digitale oplossing moet het proces “Klinisch, mensgebonden onderzoek” optimaal ondersteunen
-B › De software moet passen in het digitale landschap van het RIVM
-C › De leverancier van de software streeft een partnership met het RIVM na en geeft actief invulling aan een gezamenlijke (door)ontwikkeling
-D › Er is een ontwikkelagenda van de software
-E › Wat is het kostenmodel van de applicatie?
-F › In welke mate is de digitale ondersteuning een standaard oplossing vs maatwerk?
-G › De software voldoet aan alle eisen rondom wet- en regelgeving (specifiek voor mensgebonden onderzoek)
-H › Inzicht in het beheer van de applicatie
-I › Inzicht in het leveranciersprofiel
 
 ### De toekomstige digitale oplossing moet het proces “Klinisch, mensgebonden onderzoek” optimaal ondersteunen; geef inzicht in de belangrijkste functies van de applicatie
 - *Hoe is het beheer van deelnemers ingevuld?* Het beheer voldoet volledig aan de GDPR regels.
-- *Hoe is het beheer van vragenlijsten ingevuld (denk bijvoorbeeld aan complexe logica, routering etc.)?* Er zijn diverse mogelijkheden voor het tonen/verbergen van vragen afhankelijk van bijvoorbeeld eerder ingevulde antwoorden, het behoren tot een randomisatiearm etc.
+- *Hoe is het beheer van vragenlijsten ingevuld (denk bijvoorbeeld aan complexe logica, routering etc.)?* Er zijn diverse mogelijkheden voor het tonen/verbergen van vragen afhankelijk van bijvoorbeeld eerder ingevulde antwoorden, het behoren tot een randomisatiearm etc. Eén vragenlijst kan verschillende talen bevatten.
 - *Hoe gaat de software om met herhaalmetingen en longitudinaal onderzoek?* Wanneer de vragen per meting bepaald zijn, dan kunnen deze probleemloos geagendeerd worden volgens een vast patroon of door middel van ongeplande bezoeken.
-- *Welke mogelijkheden biedt de applicatie om veelvoorkomende handelingen te automatiseren (bijvoorbeeld opvolging naar deelnemers)?* Standaard is hierin niet voorzien, maar in het verleden hebben we wel op basis van de webservices opvolgings-herinneringen gegenereerd in externe plannings systemen
+- *Welke mogelijkheden biedt de applicatie om veelvoorkomende handelingen te automatiseren (bijvoorbeeld opvolging naar deelnemers)?* Standaard is hierin niet voorzien, maar in het verleden hebben we wel op basis van de webservices opvolgings-herinneringen gegenereerd in externe plannings systemen.
 - *Welke standaard rapportages zijn aanwezig en welke mogelijkheden zijn er om zelf rapportages aan te maken?* Er zijn geen standaard rapportages, wel de mogelijkheid data te exporteren naar R, SAS of SPSS.
-- *In welke mate is een workflow in te stellen zodanig dat deze bij het werkproces van de afdeling past?* Natuurlijk hangt dit af van de processen van de afdeling, maar in de loop der jaren hebben we de software in instellingen van divers karakter efficient kunnen inzetten
+- *In welke mate is een workflow in te stellen zodanig dat deze bij het werkproces van de afdeling past?* Natuurlijk hangt dit af van de processen van de afdeling, maar in de loop der jaren hebben we de software in instellingen van divers karakter efficiënt kunnen inzetten
 - *Hoe is de software geschikt gemaakt voor alle doelgroepen, zowel gebruikers van het RIVM als deelnemers aan de studie (bijvoorbeeld gebruiksgemak en toegankelijkheid voor mensen met een andere taal of beperking)?*
-	Voor LibreClinica, de klinische data, geldt dat de interface is diverse talen te gebruiken is, afhankelijk van de instelling van de browser. LimeSurvey, voor de deelnemer vragenlijsten, kan zoveel taal varianten aan als gewenst. De output komt allemaal in dezelfde tabel.
+	Voor LibreClinica, de klinische data, geldt dat de interface is diverse talen te gebruiken is, afhankelijk van de instelling van de browser. LimeSurvey, voor de deelnemer vragenlijsten, kan zoveel taal varianten aan als gewenst. Tevens is het een van de doelstellingen van LimeSurvey om te voldoen aan WCAG[^11].
 
 ### De toekomstige digitale oplossing moet passen in het digitale landschap van het RIVM
 - *Geef een toelichting op de opzet van de applicatie (in applicatieservices en functies)* Er kan voor twee varianten gekozen worden: on premise of externe hosting. Bij beide varianten kan een virtuele server ingericht worden met bijvoorbeeld 16G aan geheugen en 500Gb aan diskruimte.
@@ -57,7 +39,7 @@ I › Inzicht in het leveranciersprofiel
 
 ### Wat is het kostenmodel van de applicatie?
 - *Geef een toelichting op het kostenmodel (prijs/licentiemodel, indexatie)* Omdat TrialDataSolutions met opensource werkt bestaan de kosten uit aanschaf/huur plus beheer van een (virtuele) server en het aantal door ons gewerkte uren. 
-- *Welke variaties zijn daarin mogelijk (staffels, op- en afschaling)* Dit is wat ingewikkeld uit te leggen, maar op één server kunnen meerdere LibreClinica instanties bestaan. Per LibreClinica instantie kunnen meerdere studies opgezet worden. In het verleden hebben we verschillende variaties hierop geïmplementeerd: bijvoorbeeld 1 LibreClinica-instantie met 300 studies, maar ook 1 LibreClinica-instantie per studie, met dan wel de ontwikkel-omgeving en de produktieomgeving samen, etc.
+- *Welke variaties zijn daarin mogelijk (staffels, op- en afschaling)* Dit is wat ingewikkeld uit te leggen, maar op één server kunnen meerdere LibreClinica instanties bestaan. Per LibreClinica instantie kunnen meerdere studies opgezet worden. In het verleden hebben we verschillende variaties hierop geïmplementeerd: bijvoorbeeld 1 LibreClinica-instantie met 300 studies, maar ook 1 LibreClinica-instantie per studie, met dan wel de ontwikkel-omgeving en de produktieomgeving samen, etc. Wanneer u een concreet voorbeeld van een onderzoek hebt maken we graag een inschatting van het aantal uren dat wij daarmee bezig zouden zijn.
 - *Geef een indicatie van de kosten over de gehele te verwachten levensduur (TCO)* Dat is vrij moeilijk aan te geven, anders dan in voorbeelden. 
 
 ### In welke mate is de software een standaard oplossing vs maatwerk?
@@ -75,9 +57,8 @@ I › Inzicht in het leveranciersprofiel
 
 ### Inzicht in het leveranciersprofiel
 - *Korte schets van de organisatie (omvang, locatie, continuïteit)* TrialDataSolutions, gevestigd in Amsterdam, is ruim 15 jaar werkzaam op het gebied van EDC. 
-- *Welke relevante klanten in de sector?* Onze klanten zijn bijna allemaal academisch of non-profit, in en buiten Europa.
-- *Wat is het onderscheidend vermogen tov andere leveranciers?* 
-
+- *Welke relevante klanten in de sector?* Onze klanten zijn bijna allemaal academisch of non-profit, binnen en buiten Europa.
+- *Wat is het onderscheidend vermogen tov andere leveranciers?* Alleen gewerkte uren worden in rekening gebracht.
 
 
 [^1]: [LibreClinica](https://libreclinica.org) is de opvolger van [OpenClinica] opensource software voor Electronic Data Capture
@@ -90,3 +71,4 @@ I › Inzicht in het leveranciersprofiel
 [8^]: [UMIN](https://www.umin.ac.jp/ctr/index-j.htm)
 [9^]: [i81n](http://trialdatasolutions.com/tds/howto/propertiesfiles.jsp)
 [10^]: [Repo t.b.v. het importeren van LimeSurvey-data in LibreClinica](https://github.com/GerbenRienk/dc_oli_lva)
+[11^]: [LimeSurvey WCAG](https://www.limesurvey.org/manual/Accessibility)
