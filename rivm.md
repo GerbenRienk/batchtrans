@@ -2,11 +2,13 @@
 De oplossing die we u willen aanbieden bestaat uit twee OpenSource pakketten: LibreClinica[^1] voor klinische data en LimeSurvey[^2] voor PatientReportedOutcomeMeasurements (PROM's).
 Beide worden al decennia lang wereldwijd gebruikt en zijn uitstekend te combineren, omdat beide webservices ondersteunen.
 
+Vanzelfsprekend zijn we niet tot in detail op de hoogte van de IT infrastruktuur van het RIVM, maar we zagen in een publikatie over de database voor COVID-19 epidemiologie [^3] een architectuur plaat met het RIVM als het middelpunt, met een breed palet aan software. Dit betekent dat er (waarschijnlijk meer dan voldoende) expertise is om een extra Ubuntu-server in te richten om deze twee applicaties en zowel hun onderlinge communicatie, als de communicatie met interne en eventueel externe systemen te laten draaien.
+
+We zagen dat in het recente verleden gebruik is gemaakt van onder andere GLEAN[^4] en Castor[^5] en dit zijn natuurlijk produkten die zich bewezen hebben. Echter 
 
 
-## verwijzingen
-[^1]: [LibreClinica](https://libreclinica.org) is de opvolger van [OpenClinica] opensource 
-[^2]: [LimeSurvey](https://github.com › LimeSurvey › LimeSurvey)
+## Ook nog melden
+University Hospital Medical Information Network (UMIN) Center 
 
 
 
@@ -21,6 +23,7 @@ worden de volgende thema’s meegenomen:
 • Voldoen aan wet- en regelgeving voor mensgebonden onderzoek.
 • Beheer van de applicatie.
 • Leveranciersprofiel en continuïteit.
+
 3.3 Vragen
 U wordt vriendelijk verzocht de vragen in de bijgevoegde PowerPoint (“Themas voor Inkoop
 clinical research tooling RIVM”) schriftelijk te beantwoorden. Mochten de vragen in een
@@ -104,31 +107,7 @@ I Inzicht in het leveranciersprofiel
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[^1]: [LibreClinica](https://libreclinica.org) is de opvolger van [OpenClinica] opensource software voor Electronic Data Capture
+[^2]: [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) 
+[^3]: [The daily updated Dutch national database on COVID-19 epidemiology, vaccination and sewage surveillance](https://pmc.ncbi.nlm.nih.gov/articles/PMC10359398/)
+[^4]: [GLEAN op de site van Sidekick IT](https://sidekickit.nl/optimalisatie-rivm-glean-study-manager/)
