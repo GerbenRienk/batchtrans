@@ -1,10 +1,10 @@
 ## Inleiding en algemene beschrijving
 De oplossing die we u willen aanbieden bestaat uit twee OpenSource pakketten: LibreClinica[^1] voor klinische data en LimeSurvey[^2] voor PatientReportedOutcomeMeasurements (PROM's).
-Beide worden al decennia lang wereldwijd gebruikt en zijn uitstekend te combineren, omdat beide webservices ondersteunen.
+Beide worden al decennia lang wereldwijd gebruikt en zijn uitstekend te combineren, omdat beide webservices ondersteunen. Samenwerking met TrialDataSolutions biedt het RIVM de mogelijkheid om deze techniek snel in te zetten, door training intern deskundigheid op te bouwen en bij tijdelijk capaciteits tekort een deel van de werkzaamheden uit te besteden.
 
 Vanzelfsprekend zijn we niet tot in detail op de hoogte van de IT infrastruktuur van het RIVM, maar we zagen in een publikatie over de database voor COVID-19 epidemiologie [^3] een architectuur plaat met het RIVM als het middelpunt, met een breed palet aan software. Dit betekent dat er (waarschijnlijk meer dan voldoende) expertise is om een extra Ubuntu-server in te richten om deze twee applicaties en zowel hun onderlinge communicatie, als de communicatie met interne en eventueel externe systemen te laten draaien.
 
-We zagen dat in het recente verleden gebruik is gemaakt van onder andere GLEAN[^4] en Castor[^5] en dit zijn natuurlijk produkten die zich bewezen hebben. Echter 
+We zagen dat in het recente verleden gebruik is gemaakt van onder andere GLEAN[^4] en Castor[^5] en dit zijn natuurlijk produkten die zich bewezen hebben. Echter, voor wat bijvoorbeeld meertalige vragenlijsten, layout die anders is dan alles-in-een-lange-rij, gebruik van klikbare afbeeldingen, etc. is er weinig flexibliiteit om maatwerk te leveren.
 
 
 ## Ook nog melden
@@ -111,3 +111,4 @@ I Inzicht in het leveranciersprofiel
 [^2]: [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) 
 [^3]: [The daily updated Dutch national database on COVID-19 epidemiology, vaccination and sewage surveillance](https://pmc.ncbi.nlm.nih.gov/articles/PMC10359398/)
 [^4]: [GLEAN op de site van Sidekick IT](https://sidekickit.nl/optimalisatie-rivm-glean-study-manager/)
+[^5]: [The RECLAIM adaptive platform trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC13020272)
